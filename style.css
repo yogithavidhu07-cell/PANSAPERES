@@ -1,0 +1,450 @@
+
+/* ==========================================
+   PANSAPERES - PREMIUM HERITAGE DESIGN
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #9B742E;
+    --primary-dark: #76551F;
+    --green: #172D28;
+    --green-light: #244239;
+    --background: #F7F4EC;
+    --white: #FFFFFF;
+    --ivory: #F5EBD8;
+    --text: #292B28;
+    --muted: #77766F;
+    --border: #E5DFD1;
+    --success: #287A50;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #142720, #203B32);
+    color: var(--ivory);
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(20, 39, 32, 0.12);
+}
+
+header h1 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: clamp(23px, 3vw, 32px);
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #D8B56C;
+}
+
+header p {
+    color: #E4DCCB;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 19px;
+}
+
+#networkStatus {
+    font-size: 12px;
+    color: #D8E8D9;
+    background: rgba(255,255,255,0.09);
+    padding: 7px 15px;
+    border: 1px solid rgba(216,181,108,0.3);
+    border-radius: 30px;
+}
+
+/* MAIN */
+
+main {
+    width: 84%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* HERO */
+
+.hero {
+    padding: 85px 0 65px;
+}
+
+.tagline {
+    display: inline-block;
+    color: var(--primary-dark);
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 11px;
+    background: #EFE5D1;
+    padding: 8px 17px;
+    border-radius: 3px;
+}
+
+.hero h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(43px, 6vw, 66px);
+    font-weight: 600;
+    line-height: 1.08;
+    margin: 23px 0;
+    max-width: 800px;
+    color: var(--green);
+    letter-spacing: -0.5px;
+}
+
+.hero > p:last-child {
+    color: var(--muted);
+    margin-top: 18px;
+    font-size: 16px;
+    max-width: 650px;
+}
+
+/* SECTIONS */
+
+section {
+    margin: 45px 0;
+}
+
+section h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    margin-bottom: 14px;
+    font-size: 34px;
+    font-weight: 600;
+    color: var(--green);
+}
+
+section > p {
+    color: var(--muted);
+}
+
+/* SEARCH AND UPLOAD CONTROLS */
+
+.search-controls,
+.upload-controls,
+.pdf-search-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 22px 0;
+}
+
+input,
+select {
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 14px;
+    background: var(--white);
+    min-width: 0;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(155, 116, 46, 0.12);
+}
+
+.search-controls input,
+.pdf-search-controls input {
+    flex: 1;
+}
+
+.search-controls select {
+    width: 30%;
+}
+
+/* BUTTONS */
+
+button {
+    padding: 13px 21px;
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+    background: var(--green);
+    color: var(--ivory);
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 13px rgba(23, 45, 40, 0.13);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    background: #A5A39B;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* RESOURCE CARDS */
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.resource-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 18px rgba(30, 40, 30, 0.035);
+    transition: all 0.25s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    border-color: #C5A76A;
+    box-shadow: 0 12px 25px rgba(30, 40, 30, 0.08);
+}
+
+.resource-card h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    margin: 12px 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--green);
+}
+
+.resource-card p {
+    color: var(--muted);
+    font-size: 14px;
+    min-height: 45px;
+    margin-bottom: 18px;
+}
+
+.stream-label {
+    display: inline-block;
+    color: var(--primary-dark);
+    background: #F3EBDD;
+    padding: 5px 11px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+/* UPLOAD AND PDF SEARCH */
+
+.upload-section,
+.search-pdf-section {
+    background: var(--white);
+    padding: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 18px rgba(30, 40, 30, 0.035);
+}
+
+.upload-section > p,
+.search-pdf-section > p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+#pdfInput {
+    flex: 1;
+    width: 100%;
+}
+
+/* SAVED PDF ITEMS */
+
+#savedPdfList {
+    margin-top: 20px;
+}
+
+.saved-pdf-item,
+.pdf-result {
+    padding: 19px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    margin: 12px 0;
+    background: var(--white);
+    overflow-wrap: anywhere;
+    transition: border-color 0.2s;
+}
+
+.saved-pdf-item:hover,
+.pdf-result:hover {
+    border-color: #C5A76A;
+}
+
+.saved-pdf-item p {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.saved-pdf-item button {
+    margin: 4px 6px 4px 0;
+}
+
+/* DELETE BUTTON */
+
+.saved-pdf-item button:last-child {
+    background: #963D35;
+    border-color: #963D35;
+}
+
+.saved-pdf-item button:last-child:hover {
+    background: #762E28;
+}
+
+/* PDF RESULTS */
+
+#pdfSearchResults {
+    margin-top: 22px;
+}
+
+#pdfSearchResults h3 {
+    margin-bottom: 15px;
+    color: var(--green);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 25px;
+}
+
+.pdf-result h4 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.pdf-result p {
+    color: #625F57;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.pdf-result button {
+    margin-top: 10px;
+}
+
+.pdf-page-number {
+    font-weight: 700;
+    color: var(--primary-dark) !important;
+}
+
+mark {
+    background: #F4E2A8;
+    color: #574014;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+/* OFFLINE INFO */
+
+.offline-info {
+    background: linear-gradient(120deg, #E8EBDD, #F3EBDD);
+    padding: 40px;
+    margin: 60px 0;
+    border-radius: 8px;
+    border: 1px solid #D8CEB8;
+}
+
+.offline-info h2 {
+    color: var(--green);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.offline-info p {
+    margin-top: 12px;
+    color: #625F57;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--green);
+    color: var(--ivory);
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 65px;
+    border-top: 2px solid var(--primary);
+}
+
+footer p {
+    color: #D8D1C2;
+}
+
+/* EMPTY MESSAGE */
+
+.empty-message {
+    color: var(--muted);
+    padding: 15px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+    main {
+        width: 90%;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 5%;
+    }
+
+    .hero {
+        padding: 55px 0 40px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+
+    .search-controls,
+    .upload-controls,
+    .pdf-search-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-controls input,
+    .search-controls select,
+    .pdf-search-controls input,
+    #pdfInput {
+        width: 100%;
+    }
+
+    .upload-section,
+    .search-pdf-section {
+        padding: 23px;
+    }
+
+    .offline-info {
+        padding: 27px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+}
